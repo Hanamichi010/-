@@ -1,0 +1,6 @@
+// Cloudflare に公開するときの設定。/timeline のような URL でも index.html を返す（# を使わないため）。名前は site.config.json の "name" が使われる（ここは変えなくてよい）
+{
+  "name": "my-site",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "./dist", "not_found_handling": "single-page-application" }
+}
